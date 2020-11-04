@@ -190,6 +190,8 @@ e.prototype.FetchCustomLogoPosition = function() {
 
 ### List View Proof of Concept
 
+![](https://i.imgur.com/61W2gs8.png)
+
 ##### [Snippet](../tree/dev/snippets/Steam%20UI%20List%20View%20Changes.js)
 
 
