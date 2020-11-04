@@ -45,7 +45,7 @@ e.prototype.ComputeLayout = function() {
 }
 ```
 
-##### [Snippet](../snippets/libraryroot%20snippets%20HOME%20page%20scrolling.js)
+##### [Snippet](..tree/dev/snippets/libraryroot%20snippets%20HOME%20page%20scrolling.js)
 
 ### Extra context menu items
 
@@ -190,7 +190,7 @@ e.prototype.FetchCustomLogoPosition = function() {
 
 ### List View Proof of Concept
 
-##### [Snippet](../snippets/Steam%20UI%20List%20View%20Changes.js)
+##### [Snippet](..tree/dev/snippets/Steam%20UI%20List%20View%20Changes.js)
 
 
 
