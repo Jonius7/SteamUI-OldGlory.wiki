@@ -45,6 +45,8 @@ e.prototype.ComputeLayout = function() {
 }
 ```
 
+##### [Snippet](../snippets/libraryroot%20snippets%20HOME%20page%20scrolling.js)
+
 ### Extra context menu items
 
 ![](https://i.imgur.com/xgPm4x3.png)
@@ -183,3 +185,12 @@ e.prototype.FetchCustomLogoPosition = function() {
 	})
 }
 ```
+
+
+
+### List View Proof of Concept
+
+##### [Snippet](../snippets/Steam%20UI%20List%20View%20Changes.js)
+
+
+
