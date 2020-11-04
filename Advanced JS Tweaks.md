@@ -57,12 +57,19 @@ Examples here include original code and adding two items: **Store Page**, and **
 
    ```javascript
    return R.createElement(ia.c, null, !this.props.omitPrimaryAction && this.GetPrimaryActionMenuItem(n, c),
+                          
    R.createElement(ia.d, {
        onSelected: this.ViewStorePage
    }, Object(xe.d)("#AppDetails_Links_Store")),
    R.createElement(ia.d, {
        onSelected: this.ViewDiscussionsPage
    }, Object(xe.d)("#AppDetails_Link_Discussions")),
+   
+   0 < r.length && R.createElement(ia.d, { 
+       onSelected: function() {
+           return t.RemoveFromFavorites(r)
+       }
+   ...
    ```
 
    
