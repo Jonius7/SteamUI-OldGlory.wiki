@@ -1,7 +1,7 @@
 Welcome to the SteamUI-OldGlory wiki!
 
-[CSS Tweaks](CSS Tweaks.md)
+[CSS Tweaks](CSS Tweaks)
 
-[JS Tweaks](JS Tweaks.md)
+[JS Tweaks](JS Tweaks)
 
-[Advanced JS Tweaks](Advanced JS Tweaks.md)
+[Advanced JS Tweaks](Advanced JS Tweaks)
