@@ -47,7 +47,97 @@ e.prototype.ComputeLayout = function() {
 
 ### Extra context menu items
 
+![](https://i.imgur.com/xgPm4x3.png)
 
+There are 3 places to edit if you want to add extra context menu items
+
+Examples here include original code and adding two items: **Store Page**, and **Discussions**
+
+1. Add `React.createElement` methods for new context menu items:
+
+   ```javascript
+   return R.createElement(ia.c, null, !this.props.omitPrimaryAction && this.GetPrimaryActionMenuItem(n, c),
+   R.createElement(ia.d, {
+       onSelected: this.ViewStorePage
+   }, Object(xe.d)("#AppDetails_Links_Store")),
+   R.createElement(ia.d, {
+       onSelected: this.ViewDiscussionsPage
+   }, Object(xe.d)("#AppDetails_Link_Discussions")),
+   ```
+
+   
+
+2. add prototype functions where `ShowCDKeys` is (example here is adding Store Page and Discussions Page Links)
+
+```javascript
+}, e.prototype.ShowCDKeys = function() {
+                    window.location.href = "steam://cdkeys/" + this.props.overview.appid
+}, e.prototype.ViewStorePage = function() {
+    window.location.href = "steam://store/" + this.props.overview.appid
+}, e.prototype.ViewDiscussionsPage = function() {
+    window.location.href = g.a.ResolveURL("GameHubDiscussions", this.props.overview.appid)
+```
+
+3. Initialise these objects
+
+   ```javascript
+   Object(j.c)([se.a], e.prototype, "ShowCDKeys", null), 
+   Object(j.c)([se.a], e.prototype, "ViewStorePage", null),
+   Object(j.c)([se.a], e.prototype, "ViewDiscussionsPage", null), 
+   Object(j.c)([se.a], e.prototype, "ShowControllerConfig", null),
+   ```
+
+#### How did I figure this sh** out?
+
+I looked at how `ShowCDKeys` was coded and modelled it off that. For the link to the `GameHubDiscussions` I looked at how the Navigation bar links were created (see **Change order of Navigation Bar Links** for more details).
+
+### Change order of Navigation Bar Links
+
+![](https://i.imgur.com/oKSvVGp.png)
+
+The Points Shop link on a Game Page's Navigation Bar has moved up to 3rd, while Discussions is now 5th. In some cases this may be undesired, and you want to reorder the links
+
+```javascript
+return this.props.overview.BIsModOrShortcut() || (r = (n = !(t = Object(D.a)(E.b.LAUNCHER_TYPE)) && Gp.GetBadgeData(this.props.overview.appid)) && n.bHasBadgeData && 0 < (null === (e = n.rgCards) || void 0 === e ? void 0 : e.length), o = [{
+    label: Object(xe.d)("#AppDetails_Links_Store"),
+    url: g.a.BuildStoreAppURL(i, "primarylinks")
+}], t || o.push({
+    label: Object(xe.d)("#AppDetails_Links_Community"),
+    link: "GameHub",
+    appid: i
+}), r && o.push({
+    label: Object(xe.d)("#AppDetails_Links_PointsShop"),
+    url: g.a.BuildAppPointsShopURL(i)
+}), t || (o.push({
+    label: Object(xe.d)("#AppDetails_Link_FindGroups"),
+    url: g.a.BuildSteamURL("CommunityGroupSearch", this.props.overview.display_name)
+}), o.push({
+    label: Object(xe.d)("#AppDetails_Link_Discussions"),
+    link: "GameHubDiscussions",
+    appid: i
+}), o.push({
+    label: Object(xe.d)("#AppDetails_Link_Guides"),
+    link: "GameHubGuides",
+    appid: i
+})), this.props.workshopVisible && o.push({
+    label: Object(xe.d)("#AppDetails_Link_Workshop"),
+    link: "SteamWorkshopPage",
+    appid: i
+}), this.props.marketPresence && o.push({
+    label: Object(xe.d)("#AppDetails_Link_Market"),
+    link: "CommunityMarketApp",
+    appid: i
+}), o.push({
+    label: Object(xe.d)("#AppDetails_Link_Support"),
+    link: "HelpAppPage",
+    appid: i
+})), this.props.showControllerConfig && o.push({
+    label: Object(xe.d)("#AppDetails_Link_Controller"),
+    url: "steam://currentcontrollerconfig/" + i
+}), o
+```
+
+What you basically want to do is just change the order the links appear in the function, i.e. the `o.push` function calls.
 
 ### Stop reloading the Home page when going to Downloads and back to Library
 
@@ -55,13 +145,13 @@ testing in `libraries.js`, commenting out:
 
 `t[W]||c.Component.prototype.forceUpdate.call(t),`
 
-Effect: What loads?:
+**Effect**: What loads?:
 
 Loads: Main page, Recent Games, Play Next, What's New Shelf
 
-Doesn't Load: All Games Shelf grid (however the sort dropdown does reload the grid), Individual game pages
+**Doesn't Load**: All Games Shelf grid (however the sort dropdown does reload the grid), Individual game pages
 
-Can still run games from the Left Sidebar via click
+Can still run games from the Left Sidebar via double click, or right click context menu.
 
 
 
