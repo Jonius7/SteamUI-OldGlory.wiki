@@ -40,15 +40,17 @@ By changing the grid spacing in CSS only, you are changing how wide a row in the
 
 | Original Code                                                | Tweaked Code                                                 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| `(n = 111, r = !0) : 2 == e ? n = 148 : 3 == e && (n = 222), {` | `(n = 160, r = !0) : 2 == e ? n = 200 : 3 == e && (n = 160), {` |
+| `(n = 111, r = !0) : 2 == e ? n = 148 : 3 == e && (n = 222), {` | `(n = 80, r = !0) : 2 == e ? n = 120 : 3 == e && (n = 160), {` |
 
-You want to change the 3 values highighted in yellow here. They correspond to the Small, Medium, Large image sizes in **Steam Library Settings**
+You want to change the 3 values highlighted in yellow here. They correspond to the Small, Medium, Large image sizes in **Steam Library Settings**
 
 Default widths are `111` for **Small**, `148` for **Medium**, `222` for **Large**
 
 ![](https://i.imgur.com/pYvaJcy.png)
 
 ![](https://i.imgur.com/2QRrVDD.png)
+
+An automated way to do this will be coming with the GUI (yet to be released)
 
 ### Vertical Nav Bar
 
