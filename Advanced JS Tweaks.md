@@ -186,6 +186,25 @@ e.prototype.FetchCustomLogoPosition = function() {
 }
 ```
 
+### I want ADD SHELF button to add Shelf to bottom, not top
+
+This is the function in question.` eSortBy: 1` = top shelf?
+
+```javascript
+n.prototype.AddNewShowcase = function(e) {
+    void 0 === e && (e = "");
+    var t = Date.now()
+    , n = {
+        nShowcaseId: t,
+        strCollectionId: e,
+        eSortBy: 1,
+        nLastChangedMS: Date.now()
+    };
+    this.m_mapShowcases.set(t, n),
+        this.SaveShowcase(n)
+}
+```
+
 
 
 ### List View Proof of Concept
