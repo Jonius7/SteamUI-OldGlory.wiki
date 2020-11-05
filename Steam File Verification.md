@@ -69,3 +69,10 @@ This is the most comprehensive forum post I could find on how to edit and keep e
 
 ## Using a Steam skin instead (`webkit.css`)
 
+> So, `webkit.css` in the `skins/[skin name]/resource folder` does appear to work, however it seems to handle some CSS differently compared to modifying libraryroot.css, and likely requires more !important tags to stick. Viewing it [the `webkit.css` tweaks] in the Chrome Dev tools labels `webkit.css `code as "injected stylesheet".
+>
+> -- <cite>Jonius7</cite>
+
+>  Yeah the webkit is a bit odd. I know it works but not for everything. The patcher works really well though.
+>
+> -- <cite>The HopelessGamer</cite>

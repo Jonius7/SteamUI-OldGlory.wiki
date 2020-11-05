@@ -7,9 +7,9 @@ I will try and grab the CSS tweaks I suggested on the forums to help those who a
 ### Remove "pop in"/"zoom" from game grid images.
 
 > I can't speak for anyone else, but I get migraines from zooming animation. In "Large Mode," each tile zooms on mouseover. I get the same migraines from Google Maps, and many other websites.
-
+>
 > I also get migraines from smooth scrolling animation. In "Large Mode," trying to page dwn results in smooth scrolling animation, as well as zooming animation when the ties pass under the cursor.
-
+>
 > I also get migraines from flashing, like this website. 
 
 The "zoom in" or popping of game image tiles is controlled by this CSS.
