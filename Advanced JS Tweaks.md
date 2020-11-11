@@ -215,3 +215,27 @@ n.prototype.AddNewShowcase = function(e) {
 
 
 
+> For that matter, is there any way to replace the tiny icons on the left list with the full size images we used to have?
+>
+> Basically I want to get it back to the old **list-view**... but not the super small version it currently is. The one where each game is like... an inch-tall row with the last play-date, indicators for newness or whatever.
+> Is any of this even remotely possible?
+>
+> Unfortunately I haven't used any sort of CSS knowledge since about 2001... so to say it is out of date would be an understatement.
+>
+> -- <cite>SotiCoto</cite>
+
+
+
+> To get something like the old list view with all the information would require some sort of JavaScript. As the JS is minified, I wouldn't have much idea what to edit since all the variable names are single letters. Otherwise, it should be fairly easy to do.
+>
+> -- <cite>Jonius7</cite>
+
+
+
+> That would require tampering with Javascript and even though i can write it, its not something im willing to play with on steam in that regard. CSS is one thing as its mainly cosmetic, Javascript is a bit more than that and i really do not fancy getting into trouble over it.
+>
+> Changing how the client functions by editing the javascript and helping others in the community of whom may not understand it enough to make sure they keep themselves safe is just not worth the risk.
+>
+> -- <cite>The HopelessGamer</cite>
+
+At this point I am still entertaining the idea of coding up a List View.

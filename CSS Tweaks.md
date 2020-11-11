@@ -82,3 +82,13 @@ Similar thing for the `FriendStatusHover`:
 }
 ```
 
+
+
+#### Make Left Sidebar 100% width
+
+```css
+.library_LeftListSizableContainer_9sPoV {
+  width: 100% !important;
+}
+```
+

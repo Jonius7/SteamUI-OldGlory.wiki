@@ -10,7 +10,9 @@ If you use **SteamFriendsPatcher** you would know about using `steamui\libraryro
 
 ### How does SteamFriendsPatcher work?
 
-
+> I tried out ***Steam Friend Patcher*** - which creates `libraryroot.original.css` and `libraryroot.custom.css` (basically separates the original css and custom css into separate files) and uses `@import` in `libraryroot.css` to use them. Also pads out the rest of the file with **blank spaces** to match the **original file length**.
+>
+> -- <cite>Jonius7</cite>
 
 
 
