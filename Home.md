@@ -3,10 +3,16 @@
 #### README
 
 - [Latest README on /dev](https://github.com/Jonius7/SteamUI-OldGlory/blob/dev/README.md)
+- [Gallery](Gallery)
 
 #### Steam Client
 
 - [Steam File Verification - How does it work?](Steam-File-Verification)
+- [Steam Folder Tidbits](Steam-Folder-Tidbits)
+
+#### Dev/Debugging
+
+- [Chrome DevTools](Chrome-DevTools)
 
 #### CSS
 
