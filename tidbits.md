@@ -46,5 +46,5 @@ has some interesting stuff
 
 `steamui_[language].txt` contains all the text strings throughout the client and library
 
-`url_list` contains a list of all those `steam://` url links. Could come in handy
+`url_list` contains a bunch of url links. Could come in handy
 
