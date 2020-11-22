@@ -100,6 +100,33 @@ Examples here include original code and adding two items: **Store Page**, and **
 
 I looked at how `ShowCDKeys` was coded and modelled it off that. For the link to the `GameHubDiscussions` I looked at how the Navigation bar links were created (see **Change order of Navigation Bar Links** for more details).
 
+#### List of Links to recreate
+
+|                            |                                                              |
+| -------------------------- | ------------------------------------------------------------ |
+| Store Page                 | steam://store/[appid]                                        |
+| News                       | steam://appnews/[appid]                                      |
+| Community Hub              | steam://url/GameHub/[appid]                                  |
+| Forum (Discussions)        | https://steamcommunity.com/app/[appid]/discussions/          |
+| Community Guides           | https://steamcommunity.com/app/[appid]/guides/               |
+| Downloadable Content (DLC) | ??                                                           |
+| Workshop                   | steam://url/SteamWorkshopPage/255710                         |
+| Screenshots                | steam://open/screenshots/[appid]                             |
+| Write Review               | https://store.steampowered.com/recommended/recommendgame/[appid] |
+| Manual                     | https://steamcdn-a.akamaihd.net/steam/apps/[appid]/manuals/[filename]?t=[timestamp]<br />http://store.steampowered.com/manual/[appid]/ (external) |
+
+Store Page
+
+News
+
+Community Hub
+
+Forum (Discussions)
+
+Community Guides
+
+Screenshots
+
 ### Change order of Navigation Bar Links
 
 ![](https://i.imgur.com/oKSvVGp.png)
