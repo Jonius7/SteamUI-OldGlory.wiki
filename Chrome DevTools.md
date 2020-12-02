@@ -39,3 +39,20 @@ Hover over the Initiator column and you get this:
 Ah there we go, we can see a couple of functions `KKYZ.e.SetSearchText`, `KKYZ.e.FetchSearchSuggestions`, and so on, that are in `libraryreet.js`
 
 Now, I have something to work on
+
+
+
+
+
+### CEF "Source Code"
+
+In `Steam\ThirdPartyLegalNotices.html`
+
+under Chromium Embedded Framework:
+
+```
+Source code for the version of CEF and Chromium used by this application can
+be found at http://developer.valvesoftware.com/wiki/Chromium_Embedded_Framework.
+```
+
+http://developer.valvesoftware.com/wiki/Chromium_Embedded_Framework

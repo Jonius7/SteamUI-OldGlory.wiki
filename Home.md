@@ -3,6 +3,7 @@
 #### README
 
 - [Latest README on /dev](https://github.com/Jonius7/SteamUI-OldGlory/blob/dev/README.md)
+- [Run on Linux](Linux)
 - [Gallery](Gallery)
 
 #### Steam Client
