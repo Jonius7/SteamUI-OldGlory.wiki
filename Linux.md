@@ -12,4 +12,17 @@ Extract to a separate folder.
 
 Run `python old_glory.py` from the terminal/console.
 
-Alternatively, use `RUN_old_glory.sh` to execute `old_glory` directly.
+Alternatively, create a `.sh` file to run old_glory directly. Eg: name it `RUN_old_glory.sh`
+
+```sh
+#!/bin/sh
+python old_glory.py
+```
+
+In terminal, make the `.sh` file executable:
+
+`chmod +x RUN_old_glory.sh`
+
+Then, to run it from the terminal:
+
+`./RUN_old_glory.sh`
