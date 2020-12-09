@@ -266,3 +266,83 @@ n.prototype.AddNewShowcase = function(e) {
 > -- <cite>The HopelessGamer</cite>
 
 At this point I am still entertaining the idea of coding up a List View.
+
+
+
+#### Removing superfluous functions
+
+`e.prototype.CalculateMaxHeight`
+not insignificant load time with calls to `this.m_contentRef.current.getClientRects()`
+If function is made to return `null`, then the only thing that breaks is the Review box
+`Cannot rad property 'nBoxHeight' of null`
+Is this good enough?
+
+
+
+`e.prototype.render` function under  `var gs = n("m0wJ"),`
+
+Starts with:
+
+```javascript
+var e = this,
+    t = this.props.overview,
+    n = this.state,
+    r = n.rgHeroImages,
+    i = n.bHasHeroImage,
+    o = n.rgLogoImages,
+    a = n.logoPosition,
+    s = n.rgHeaderBlurImages,
+    c = n.customLogoPosition,
+    l = !this.state.bLogoFailedToLoad && 0 < o.length,
+    p = ua.rightPanelWidth / 3;
+```
+
+
+
+comment it out and you got yourself just loading the play button and nav bar
+
+https://imgur.com/a/8e5Ruu9
+
+`ds = function(n) ...`
+
+​	inner game info container
+
+something in here is loading the game header, etc
+
+```javascript
+var e = this,
+    t = this.props.overview,
+    n = this.state,
+    r = n.rgHeroImages,
+    i = n.bHasHeroImage,
+    o = n.rgLogoImages,
+    a = n.logoPosition,
+    s = n.rgHeaderBlurImages,
+    c = n.customLogoPosition,
+    l = !this.state.bLogoFailedToLoad && 0 < o.length,
+    p = ua.rightPanelWidth / 3;
+return R.createElement("div", {
+    className: Object(Kn.a)(this.props.className, Ss.a.Container),
+    onContextMenu: this.ShowContextMenu
+}, R.createElement(ds, {
+    height: p,
+    editMode: this.state.bEditMode,
+    ref: this.m_refTopCapsule,
+    bLowPerfMode: Wi.BLowPerfMode(),
+    fnOnLoaded: this.props.fnOnLoaded,
+    fnOnLogoLoaded: this.OnLogoLoaded,
+    appid: this.props.overview.appid,
+    hasHeroImage: i,
+    rgHeaderImages: r,
+    rgBlurImages: s,
+    rgLogoImages: o,
+    classNameNoLogo: !l && Ss.a.NoLogoImage,
+    logoPosition: c || a,
+    fnOnPositionChanged: this.OnLogoPositionChange
+})
+
+                      );
+```
+
+Objective, move the image out of its div and into the parent div to make it sticky
+
