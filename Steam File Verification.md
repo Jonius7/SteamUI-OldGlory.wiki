@@ -16,6 +16,22 @@ If you use **SteamFriendsPatcher** you would know about using `steamui\libraryro
 
 
 
+### `5.css`, `libraryroot.css` file structure (SteamFriendsPatcher)
+
+The first lines are as follows:
+
+```css
+/*patched*/LF
+@import url("https://steamloopback.host/libraryroot.original.css");LF
+@import url("https://steamloopback.host/libraryroot.custom.css");LF
+```
+
+NOTE: no carriage returns (`CR`), just newlines (`LF`)
+
+Then the rest of the space is filled with tabs (→) or spaces ( ), up to the **original file length**. This is important, otherwise Steam will detect the file has changed and redownload the original one to overwrite it.
+
+
+
 
 
 ## Without SteamFriendsPatcher

@@ -7,7 +7,6 @@
 Requires Python 3.8+
 
 Download the source code ([⤓ Code button](https://github.com/Jonius7/SteamUI-OldGlory/archive/master.zip))
-
 Extract to a separate folder.
 
 Run `python old_glory.py` from the terminal/console.
@@ -26,3 +25,21 @@ In terminal, make the `.sh` file executable:
 Then, to run it from the terminal:
 
 `./RUN_old_glory.sh`
+
+
+
+You will need to get a patched CSS file, the one that SteamFriendsPatcher creates. Unfortunately SFP is Windows-only, but the overall structure of the `5.css`/`libraryroot.css` file is fairly simple to replicate.
+
+The first lines are as follows:
+
+```css
+/*patched*/LF
+@import url("https://steamloopback.host/libraryroot.original.css");LF
+@import url("https://steamloopback.host/libraryroot.custom.css");LF
+```
+
+NOTE: no carriage returns (`CR`), just newlines (`LF`)
+
+Then the rest of the space is filled with tabs (→) or spaces ( ), up to the **original file length**. This is important, otherwise Steam will detect the file has changed and redownload the original one to overwrite it.
+
+[More details here...](Steam-File-Verification)

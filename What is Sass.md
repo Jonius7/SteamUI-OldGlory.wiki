@@ -1,15 +1,17 @@
-# What is Sass?
+# What is Sass? (explained simply)
 
 **Sassy CSS**, or Sass, is basically an extension of CSS. 
 
 All CSS is compatible with Sass, so no need to worry there, you can use your existing CSS with no problems.
 
-The file extension is .scss, compared to regular .css
+The file extension is `.scss`, compared to regular `.css`
 
 Sass compiles to `.css` through an extension via VSCode, node.js, Ruby or otherwise. 
-In Python's case, using the library `python-libsass`
+In Python's case, using the library `libsass`.
 
 ## Why am I using Sass?
+
+*(Since Release 5.0)*
 
 The main benefit, is being able to split up your existing CSS into smaller, manageable files that cover a particular section or feature.
 
