@@ -1,6 +1,6 @@
 # What is Sass? (explained simply)
 
-**Sassy CSS**, or Sass, is basically an extension of CSS. 
+[**Sassy CSS**](https://sass-lang.com), or Sass, is basically an extension of CSS. 
 
 All CSS is compatible with Sass, so no need to worry there, you can use your existing CSS with no problems.
 
