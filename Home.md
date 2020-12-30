@@ -9,9 +9,9 @@
 #### Steam Client
 
 - [Useful Steam Documentation](Useful-Steam-Documentation)
-
 - [Steam File Verification - How does it work?](Steam-File-Verification)
 - [Steam Folder Tidbits](Steam-Folder-Tidbits)
+- [Batch Changing Logo Positions](Batch-Changing-Logo-Positions)
 
 #### Dev/Debugging
 

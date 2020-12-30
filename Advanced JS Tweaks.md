@@ -115,17 +115,7 @@ I looked at how `ShowCDKeys` was coded and modelled it off that. For the link to
 | Write Review               | https://store.steampowered.com/recommended/recommendgame/[appid] |
 | Manual                     | https://steamcdn-a.akamaihd.net/steam/apps/[appid]/manuals/[filename]?t=[timestamp]<br />http://store.steampowered.com/manual/[appid]/ (external) |
 
-Store Page
 
-News
-
-Community Hub
-
-Forum (Discussions)
-
-Community Guides
-
-Screenshots
 
 ### Change order of Navigation Bar Links
 
@@ -274,12 +264,12 @@ At this point I am still entertaining the idea of coding up a List View.
 `e.prototype.CalculateMaxHeight`
 not insignificant load time with calls to `this.m_contentRef.current.getClientRects()`
 If function is made to return `null`, then the only thing that breaks is the Review box
-`Cannot rad property 'nBoxHeight' of null`
+`Cannot read property 'nBoxHeight' of null`
 Is this good enough?
 
 
 
-`e.prototype.render` function under  `var gs = n("m0wJ"),`
+`e.prototype.render` function under  `var Fs = n("m0wJ"),`
 
 Starts with:
 
@@ -299,7 +289,30 @@ var e = this,
 
 
 
-comment it out and you got yourself just loading the play button and nav bar
+comment out this part:
+
+```javascript
+D.createElement(Ds, {
+    height: u,
+    editMode: this.state.bEditMode,
+    ref: this.m_refTopCapsule,
+    bLowPerfMode: Lo.BLowPerfMode(),
+    fnOnLoaded: this.props.fnOnLoaded,
+    fnOnLogoLoaded: this.OnLogoLoaded,
+    appid: this.props.overview.appid,
+    hasHeroImage: i,
+    rgHeaderImages: r,
+    rgBlurImages: s,
+    rgLogoImages: o,
+    classNameNoLogo: !l && Gs.a.NoLogoImage,
+    logoPosition: c || a,
+    fnOnPositionChanged: this.OnLogoPositionChange
+},
+```
+
+
+
+ and you got yourself just loading the play button and nav bar
 
 https://imgur.com/a/8e5Ruu9
 
