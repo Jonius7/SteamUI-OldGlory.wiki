@@ -50,7 +50,8 @@ Default widths are `111` for **Small**, `148` for **Medium**, `222` for **Large*
 
 ![](https://i.imgur.com/2QRrVDD.png)
 
-An automated way to do this will be coming with the GUI (yet to be released)
+An easier way to do this is with the GUI
+![](https://i.imgur.com/5PxAF3H.png)
 
 ### Vertical Nav Bar
 
