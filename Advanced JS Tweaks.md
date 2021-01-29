@@ -1,4 +1,4 @@
-These tweaks have not been fully implemented to be automated with `js_tweaker` and `fixes.txt`
+steam://url/GameHubDiscussions/255710These tweaks have not been fully implemented to be automated with `js_tweaker` and `fixes.txt`
 
 ### Increasing HOME Grid scrolling performance
 
@@ -107,10 +107,11 @@ I looked at how `ShowCDKeys` was coded and modelled it off that. For the link to
 | Store Page                 | steam://store/[appid]                                        |
 | News                       | steam://appnews/[appid]                                      |
 | Community Hub              | steam://url/GameHub/[appid]                                  |
-| Forum (Discussions)        | https://steamcommunity.com/app/[appid]/discussions/          |
+| Guides                     | steam://url/GameHubGuides/[appid]                            |
+| Forum (Discussions)        | steam://url/GameHubDiscussions/[appid]<br />https://steamcommunity.com/app/[appid]/discussions/ |
 | Community Guides           | https://steamcommunity.com/app/[appid]/guides/               |
 | Downloadable Content (DLC) | ??                                                           |
-| Workshop                   | steam://url/SteamWorkshopPage/255710                         |
+| Workshop                   | steam://url/SteamWorkshopPage/[appid]                        |
 | Screenshots                | steam://open/screenshots/[appid]                             |
 | Write Review               | https://store.steampowered.com/recommended/recommendgame/[appid] |
 | Manual                     | https://steamcdn-a.akamaihd.net/steam/apps/[appid]/manuals/[filename]?t=[timestamp]<br />http://store.steampowered.com/manual/[appid]/ (external) |
@@ -359,3 +360,14 @@ return R.createElement("div", {
 
 Objective, move the image out of its div and into the parent div to make it sticky
 
+
+
+
+
+#### Notes
+
+Could the `SteamClient.Apps.[....]` functions instead be referring to functions in `libraries.js`? 
+
+But obviously we don't have those function names
+
+First guess was the functions were from one of the `.dll`s
