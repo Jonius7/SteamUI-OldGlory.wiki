@@ -2,7 +2,7 @@
 
 
 
-## Linux
+## SteamUI-OldGlory on Linux
 
 Requires Python 3.8+
 
@@ -27,6 +27,7 @@ Then, to run it from the terminal:
 `./RUN_old_glory.sh`
 
 
+## Patching CSS on Linux
 
 You will need to get a patched CSS file, the one that SteamFriendsPatcher creates. Unfortunately SFP is Windows-only, but the overall structure of the `5.css`/`libraryroot.css` file is fairly simple to replicate.
 
