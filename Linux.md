@@ -13,6 +13,7 @@ Run `python old_glory.py` from the terminal/console.
 
 ### Running with a shell script (`.sh`)
 The source code comes with a `.sh` file included, but if you want to make your own:
+
 Create a `.sh` file to run old_glory directly. Eg: name it `RUN_old_glory.sh`
 
 ```sh
