@@ -11,7 +11,9 @@ Extract to a separate folder.
 
 Run `python old_glory.py` from the terminal/console.
 
-Alternatively, create a `.sh` file to run old_glory directly. Eg: name it `RUN_old_glory.sh`
+### Running with a .sh file
+The source code comes with a .sh file included, but if you wanted to make your own:
+Create a `.sh` file to run old_glory directly. Eg: name it `RUN_old_glory.sh`
 
 ```sh
 #!/bin/sh
