@@ -6,6 +6,8 @@ Steam Discussions: https://steamcommunity.com/discussions/forum/0/24515950198634
 
 Go to `scss/_user_module1.scss` and `scss/_user_module2.scss` where you can insert in your custom CSS.
 
+Afterwards, **Install** the updated CSS.
+
 ## Open Chrome Tools (Dev Mode)
 
 You can debug and find the CSS you're looking by opening Steam in Dev Mode
