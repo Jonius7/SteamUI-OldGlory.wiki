@@ -1,12 +1,18 @@
-This page documents the CSS Tweaks in `libraryroot.custom.css`
+This page documents a list of quick CSS Tweaks.
 
 Steam Discussions: https://steamcommunity.com/discussions/forum/0/2451595019863406679/
 
+## Add Custom CSS to existing SteamUI-OldGlory
+
+Go to `scss/_user_module1.scss` and `scss/_user_module2.scss` where you can insert in your custom CSS.
+
 ## Open Chrome Tools (Dev Mode)
+
+You can debug and find the CSS you're looking by opening Steam in Dev Mode
 
 >What I do is copy a new shortcut to Steam, right click -> Properties. In the Target box, add -dev at the end (so it should say ...\Steam\Steam.exe" -dev)
 >
->When you run Steam, you should see a CONSOLE tab, that's how you know you're in Dev mode. Then, click in the main window area and Ctrl + Shift + I to open the Chrome Dev tools.
+>When you run Steam, you should see a CONSOLE tab, that's how you know you're in Dev mode. Then, click in the main window area and Ctrl + Shift + I (or F12) to open the Chrome Dev tools.
 >
 >-- <cite>Jonius7</cite>
 
@@ -33,6 +39,14 @@ Steam Discussions: https://steamcommunity.com/discussions/forum/0/24515950198634
 ```css
 .appdetailsspotlight_ReviewContainer_3LE-6 {
   display : none !important;
+}
+```
+
+#### Hide Post-Game Summary
+
+```css
+.appdetailsoverview_Container_27RcN .appdetailsoverview_Spotlights_11kuV {
+    display: none !important;
 }
 ```
 
@@ -89,6 +103,14 @@ Similar thing for the `FriendStatusHover`:
 ```css
 .library_LeftListSizableContainer_9sPoV {
   width: 100% !important;
+}
+```
+
+#### Change Font
+
+```css
+body {
+    font-family: Arial, Helvetica, sans-serif;
 }
 ```
 
