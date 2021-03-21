@@ -1,3 +1,5 @@
+
+
 This page documents a list of quick CSS Tweaks.
 
 Steam Discussions: https://steamcommunity.com/discussions/forum/0/2451595019863406679/
@@ -115,4 +117,31 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 ```
+
+#### Remove Zoom when hovering over game images
+
+Default:
+
+```css
+.appportrait_HoversEnabled_54PuC .appportrait_LibraryItemBox_WYgDg:hover:not(.appportrait_Landscape_3VOR2) {
+    transform: rotateX(3deg) translateZ(15px);
+    filter: brightness(1.1) contrast(0.95) saturate(1);
+    box-shadow: 0px 14px 12px 0px rgba(0, 0, 0, 0.3);
+    z-index: 12;
+}
+```
+Remove effects:
+
+```css
+.appportrait_HoversEnabled_54PuC .appportrait_LibraryItemBox_WYgDg:hover:not(.appportrait_Landscape_3VOR2) {
+    transform: none;
+    filter: none;
+    box-shadow: none;
+    z-index: 12;
+}
+```
+
+
+
+
 
