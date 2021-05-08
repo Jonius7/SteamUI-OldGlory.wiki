@@ -110,7 +110,7 @@ I looked at how `ShowCDKeys` was coded and modelled it off that. For the link to
 | Guides                     | steam://url/GameHubGuides/[appid]                            |
 | Forum (Discussions)        | steam://url/GameHubDiscussions/[appid]<br />https://steamcommunity.com/app/[appid]/discussions/ |
 | Community Guides           | https://steamcommunity.com/app/[appid]/guides/               |
-| Downloadable Content (DLC) | ??                                                           |
+| Downloadable Content (DLC) | https://store.steampowered.com/dlc/[appid]/                  |
 | Workshop                   | steam://url/SteamWorkshopPage/[appid]                        |
 | Screenshots                | steam://open/screenshots/[appid]                             |
 | Write Review               | https://store.steampowered.com/recommended/recommendgame/[appid] |
