@@ -17,7 +17,7 @@
 - [CSS Tweaks](CSS-Tweaks)
 - [CSS Accessibility Tweaks](CSS-Accessibility-Tweaks)
 
-#### CSS
+#### JS
 - [JS Tweaks](JS-Tweaks)
 - [Advanced JS Tweaks](Advanced-JS-Tweaks)
 - [Yaml](Yaml)
