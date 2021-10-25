@@ -8,10 +8,10 @@
 
 #### Steam Client
 
-- [Useful Steam Documentation](Useful-Steam-Documentation)
-- [Steam File Verification - How does it work?](Steam-File-Verification)
-- [Steam Folder Tidbits](Steam-Folder-Tidbits)
-- [Batch Changing Logo Positions](Batch-Changing-Logo-Positions)
+- [Useful Steam Documentation](Steam/Useful-Steam-Documentation)
+- [Steam File Verification - How does it work?](Steam/Steam-File-Verification)
+- [Steam Folder Tidbits](Steam/Steam-Folder-Tidbits)
+- [Batch Changing Logo Positions](Steam/Batch-Changing-Logo-Positions)
 
 #### Dev/Debugging
 
@@ -19,15 +19,15 @@
 
 #### CSS
 
-- [What is Sass?](What-is-Sass)
+- [What is Sass?](CSS/What-is-Sass)
 
-- [CSS Tweaks](CSS-Tweaks)
+- [CSS Tweaks](CSS/CSS-Tweaks)
 
-- [CSS Accessibility Tweaks](CSS-Accessibility-Tweaks)
+- [CSS Accessibility Tweaks](CSS/CSS-Accessibility-Tweaks)
 
 **JS**
 
-- [JS Tweaks](JS-Tweaks)
+- [JS Tweaks](JS/JS-Tweaks)
 
-- [Advanced JS Tweaks](Advanced-JS-Tweaks)
+- [Advanced JS Tweaks](JS/Advanced-JS-Tweaks)
 
