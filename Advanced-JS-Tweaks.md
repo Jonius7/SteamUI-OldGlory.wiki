@@ -1,4 +1,3 @@
-steam://url/GameHubDiscussions/255710
 These tweaks have not been fully implemented to be automated with `js_tweaker` and `fixes.txt`
 
 ### Increasing HOME Grid scrolling performance
