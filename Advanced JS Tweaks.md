@@ -1,4 +1,4 @@
-steam://url/GameHubDiscussions/255710These tweaks have not been fully implemented to be automated with `js_tweaker` and `fixes.txt`
+These tweaks have not been fully implemented to be automated with `js_tweaker` and `fixes.txt`
 
 ### Increasing HOME Grid scrolling performance
 
@@ -165,6 +165,12 @@ return this.props.overview.BIsModOrShortcut() || (r = (n = !(t = Object(D.a)(E.b
 ```
 
 What you basically want to do is just change the order the links appear in the function, i.e. the `o.push` function calls.
+
+##Collapse Game Page Sections
+
+
+
+
 
 ### Stop reloading the Home page when going to Downloads and back to Library
 
