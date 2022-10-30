@@ -6,6 +6,8 @@
 
 Requires Python 3.8+
 
+Install the required libraries using `pip`: `pip install jsbeautifier rjsmin libsass Pillow requests requests_oauthlib`
+
 Download the source code ([⤓ Code button](https://github.com/Jonius7/SteamUI-OldGlory/archive/master.zip))
 Extract to a separate folder.
 
