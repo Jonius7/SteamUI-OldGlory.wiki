@@ -34,6 +34,11 @@ Then, to run it from the terminal:
 
 ## Patching CSS on Linux
 
+New with 5.10: Use the `Patch CSS` button in `Advanced Options`
+
+---
+Old Way:
+
 You will need to get a patched CSS file, the one that SteamFriendsPatcher creates. Unfortunately SFP is Windows-only, but the overall structure of the `5.css`/`libraryroot.css` file is fairly simple to replicate.
 
 The first lines are as follows:
