@@ -1,24 +1,18 @@
-
-
-
-
 ## SteamUI-OldGlory on Linux
 
 Requires Python 3.8+
 
-Install libraries using `pip`: 
+- Install libraries using `pip`: 
 	`pip install jsbeautifier rjsmin libsass Pillow requests requests_oauthlib maturin`
-Install Rust
+- Install Rust
 https://www.digitalocean.com/community/tutorials/install-rust-on-ubuntu-linux
-Run:
-
-​	`maturin develop` (you may need to create a Python `virtualenv` first: 
- `sudo apt install python3-venv` , then: [link](https://docs.python.org/3/library/venv.html))
+- Run: `maturin develop` (you may need to create a Python `virtualenv` first: 
+  - `sudo apt install python3-venv` , then: [link](https://docs.python.org/3/library/venv.html))
 
 Download the source code ([⤓ Code button](https://github.com/Jonius7/SteamUI-OldGlory/archive/master.zip))
 Extract to a separate folder.
 
-Run `python old_glory.py` from the terminal/console.
+Run `python3 old_glory.py` from the terminal/console.
 
 ### Running with a shell script (`.sh`)
 The source code comes with a `.sh` file included, but if you want to make your own:
