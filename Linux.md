@@ -6,7 +6,14 @@
 
 Requires Python 3.8+
 
-Install the required libraries using `pip`: `pip install jsbeautifier rjsmin libsass Pillow requests requests_oauthlib`
+Install libraries using `pip`: 
+	`pip install jsbeautifier rjsmin libsass Pillow requests requests_oauthlib maturin`
+Install Rust
+https://www.digitalocean.com/community/tutorials/install-rust-on-ubuntu-linux
+Run:
+
+​	`maturin develop` (you may need to create a Python `virtualenv` first: 
+ `sudo apt install python3-venv` , then: [link](https://docs.python.org/3/library/venv.html))
 
 Download the source code ([⤓ Code button](https://github.com/Jonius7/SteamUI-OldGlory/archive/master.zip))
 Extract to a separate folder.
