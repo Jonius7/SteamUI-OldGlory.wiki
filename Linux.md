@@ -1,7 +1,11 @@
 ## SteamUI-OldGlory on Linux
 
 Requires Python 3.8+
+- Install Python3TK and Idle:
+`sudo apt-get install python3-tk`
+`sudo apt-get install idle3`
 
+sudo apt-get install idle3
 - Install libraries using `pip`: 
 	`pip install jsbeautifier rjsmin libsass Pillow requests requests_oauthlib maturin`
 - Install Rust
