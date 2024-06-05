@@ -24,8 +24,13 @@ The source code comes with a `.sh` file included, but if you want to make your o
 
 Create a `.sh` file to run old_glory directly. Eg: name it `RUN_old_glory.sh`
 
-```sh
-#!/bin/sh
+```bash
+#!/bin/bash
+
+#name of directory with Python virtual environment
+venvdir="venv"
+
+source ../$venvdir/bin/activate
 python old_glory.py
 ```
 
