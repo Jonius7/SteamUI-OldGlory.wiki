@@ -7,7 +7,7 @@ Requires Python 3.8+
 `sudo apt install gcc-multilib`
 
 - Install libraries using `pip`: 
-	`pip install jsbeautifier rjsmin libsass Pillow requests requests_oauthlib maturin`
+	`pip install jsbeautifier rjsmin libsass Pillow requests requests_oauthlib maturin pyppeteer`
 - Install Rust
 https://www.digitalocean.com/community/tutorials/install-rust-on-ubuntu-linux
 - Run: `maturin develop` (you may need to create a Python `virtualenv` first: 
